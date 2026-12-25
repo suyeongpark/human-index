@@ -216,5 +216,5 @@ navigate_to("🔍 종목 검색", ticker_symbol="삼성전자")
 ## 보안
 
 - `.streamlit/secrets.toml` — git 제외
-- `docs/.env` — git 제외
+- `.env` — git 제외 (개인 보관용, 코드에서 자동 로드하지 않음)
 - DB 접속 정보 — GitHub **Repository secrets** 사용

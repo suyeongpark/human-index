@@ -80,14 +80,15 @@ streamlit run app.py
 │   └── import_tickers.py     # 종목 마스터 임포트
 ├── tests/                    # pytest 테스트
 ├── .github/workflows/        # GitHub Actions 자동화
-└── docs/                     # 문서 (스키마, 배포 가이드)
+└── docs/                     # 문서 (목차: docs/README.md)
 ```
 
 ## 문서
 
-- [프로젝트 구조](docs/project-structure.md) — 상세 모듈 설명
-- [DB 스키마](docs/db-schema.md) — 테이블 설계
-- [배포 가이드](docs/deploy-guide.md) — 클라우드 배포 & 운영
+- [문서 목차](docs/README.md) — 전체 문서 안내
+- [프로젝트 구조](docs/implementations/project-structure.md) — 상세 모듈 설명
+- [DB 스키마](docs/implementations/db-schema.md) — 테이블 설계
+- [배포 가이드](docs/implementations/deploy-guide.md) — 클라우드 배포 & 운영
 
 ## License
 

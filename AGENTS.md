@@ -82,8 +82,9 @@ python scripts/crawl_google_news.py
 
 | 문서 | 내용 |
 |------|------|
-| `docs/project-structure.md` | 전체 아키텍처, 디렉토리, 데이터 흐름 |
-| `docs/development-guide.md` | 코드 작성 패턴, 크롤러/후처리 모드 |
-| `docs/deploy-guide.md` | Streamlit/GitHub Actions/launchd 운영 |
-| `docs/db-schema.md` | DB 스키마 |
-| `docs/design-guide.md` | Streamlit UI/CSS 디자인 규칙 |
+| `docs/README.md` | 전체 문서 목차 |
+| `docs/implementations/project-structure.md` | 전체 아키텍처, 디렉토리, 데이터 흐름 |
+| `docs/implementations/development-guide.md` | 코드 작성 패턴, 크롤러/후처리 모드 |
+| `docs/implementations/deploy-guide.md` | Streamlit/GitHub Actions/launchd 운영 |
+| `docs/implementations/db-schema.md` | DB 스키마 |
+| `docs/implementations/design-guide.md` | Streamlit UI/CSS 디자인 규칙 |

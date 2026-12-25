@@ -121,12 +121,15 @@ human-index/
 │   └── test_hankyung.py                # 한경 컨센서스 파서 테스트
 │
 ├── docs/                               # 문서
-│   ├── project-structure.md            # 아키텍처 & 서비스 흐름 (이 문서)
-│   ├── deploy-guide.md                 # 배포 가이드
-│   ├── development-guide.md            # 개발 가이드 (코딩 스타일)
-│   ├── design-guide.md                 # 디자인 가이드
-│   ├── db-schema.md                    # DB 스키마 설계
-│   └── init-db.sql                     # DB 초기화 SQL
+│   ├── README.md                       # 문서 목차
+│   ├── requirements/                   # 요구사항 문서
+│   └── implementations/                # 구현 & 운영 문서
+│       ├── project-structure.md        # 아키텍처 & 서비스 흐름 (이 문서)
+│       ├── deploy-guide.md             # 배포 가이드
+│       ├── development-guide.md        # 개발 가이드 (코딩 스타일)
+│       ├── design-guide.md             # 디자인 가이드
+│       ├── db-schema.md                # DB 스키마 설계
+│       └── init-db.sql                 # DB 초기화 SQL
 │
 ├── requirements.txt
 ├── requirements-dev.txt                 # 개발/테스트 의존성

@@ -1,12 +1,12 @@
 """
-DB 설정 - 스크립트용 (환경변수 또는 .env 파일에서 읽음)
+DB 설정 - 스크립트용 (.streamlit/secrets.toml → 환경변수 → 기본값 순)
 """
 
 import os
 from pathlib import Path
 
 def _load_env():
-    """프로젝트 루트의 .env 파일이 있으면 로드"""
+    """.streamlit/secrets.toml이 있으면 [database] 섹션을 로드"""
     env_path = Path(__file__).parent.parent / ".streamlit" / "secrets.toml"
     if env_path.exists():
         try:
